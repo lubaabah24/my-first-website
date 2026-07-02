@@ -1,78 +1,241 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
+
 <head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <title>My Portfolio</title>
+
     <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+
 </head>
+
 <body>
 
-   <nav>
-     <a href="#home">Home</a>
-    <a href="#about">About</a>
-    <a href="#skills">Skills</a>
-    <a href="#projects">Projects</a>
-    <a href="#contact">Contact</a>
-</nav>
-<section id="home" class="hero">
+    <!-- Navigation -->
 
-<h1>Hello, I am Lubaabah </h1>
+    <nav>
 
-<p>I am a Software Engineering Student learning web development.</p>
+        <div class="logo">My Portfolio</div>
 
-<section id="about" class="about">
+        <button id="themeBtn" onclick="toggleTheme()">🌙</button>
 
-    <h2>About Me</h2>
+        <div class="menu-icon" id="menuIcon" onclick="toggleMenu()">☰</div>
 
-    <p>
-        I am a Software Engineering student who is
-        passionate about technology, web development,
-        and solving real-world problems with software.
-    </p>
+        <div class="nav-links" id="navLinks">
 
-</section>
-<section id="skills" class="skills">
+            <a href="#home">Home</a>
 
-    <h2>My Skills</h2>
+            <a href="#about">About</a>
 
-    <div class="skill-card">HTML</div>
+            <a href="#skills">Skills</a>
 
-    <div class="skill-card">CSS</div>
+            <a href="#projects">Projects</a>
 
-    <div class="skill-card">JavaScript</div>
+            <a href="#contact">Contact</a>
 
-</section>
-<section id="projects" class="projects">
+        </div>
 
-    <h2>My Projects</h2>
+    </nav>
 
-    <div class="project-card">
-        Personal Portfolio Website
-    </div>
+    <!-- Hero Section -->
 
-    <div class="project-card">
-        Calculator App
-    </div>
+    <section id="home" class="hero">
 
-    <div class="project-card">
-        To-Do List App
-    </div>
+        <img src="profile.jpg" alt="Profile Picture" class="profile-pic">
 
-</section>
-<section id="contact" class="contact">
+        <h1>Hello, I am Icon Dubaaha Daud LUBAABAH ♥</h1>
 
-    <h2>Contact Me</h2>
+        <p>
+            I am a Software Engineering Student passionate about Web Development,
+            creating beautiful websites, and solving real-world problems with technology.
+        </p>
 
-    <p>Email: daudlubaabah@gmail.com</p>
+        <p id="welcome"></p>
 
-    <p>Phone: 09138428623</p>
+        <a href="#contact" class="btn">Hire Me</a>
 
-</section>
+        <a href="#" class="btn secondary">Download CV</a>
 
-<button onclick="showMessage()">
-    Click Me
-</button>
+    </section>
 
-<script src="script.js"></script>
+    <!-- About Section -->
+
+    <section id="about" class="about">
+
+        <h2>About Me</h2>
+
+        <p>
+            I am a Software Engineering student who enjoys learning modern web
+            technologies. My goal is to become a professional software engineer
+            capable of building responsive and user-friendly web applications.
+        </p>
+
+    </section>
+
+    <!-- Skills Section -->
+
+    <section id="skills" class="skills">
+
+        <h2>My Skills</h2>
+
+        <div class="skill">
+
+            <p>HTML</p>
+
+            <div class="progress">
+
+                <div class="progress-bar html">90%</div>
+
+            </div>
+
+        </div>
+
+        <div class="skill">
+
+            <p>CSS</p>
+
+            <div class="progress">
+
+                <div class="progress-bar css">85%</div>
+
+            </div>
+
+        </div>
+
+        <div class="skill">
+
+            <p>JavaScript</p>
+
+            <div class="progress">
+
+                <div class="progress-bar js">70%</div>
+
+            </div>
+
+        </div>
+
+        <div class="skill">
+
+            <p>Python</p>
+
+            <div class="progress">
+
+                <div class="progress-bar python">60%</div>
+
+            </div>
+
+        </div>
+
+        <div class="skill">
+
+            <p>React</p>
+
+            <div class="progress">
+
+                <div class="progress-bar react">50%</div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Projects Section -->
+
+    <section id="projects" class="projects">
+
+        <h2>My Projects</h2>
+
+        <div class="project-card">
+
+            <h3>Personal Portfolio Website</h3>
+
+            <p>
+                A responsive portfolio website built using HTML, CSS and JavaScript.
+            </p>
+
+        </div>
+
+        <div class="project-card">
+
+            <h3>Calculator App</h3>
+
+            <p>
+                A calculator capable of performing basic arithmetic operations.
+            </p>
+
+        </div>
+
+        <div class="project-card">
+
+            <h3>To-Do List App</h3>
+
+            <p>
+                A task management application for organizing daily activities.
+            </p>
+
+        </div>
+
+        <div class="project-card">
+
+            <h3>Weather App</h3>
+
+            <p>
+                A weather application that will display live weather information using an API.
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- Contact Section -->
+
+    <section id="contact" class="contact">
+
+        <h2>Contact Me</h2>
+
+        <p><strong>Email:</strong> dubaahadaud@gmail.com</p>
+
+        <p><strong>Phone:</strong> 09138428623</p>
+
+    </section>
+
+    <!-- Social Media -->
+
+    <section class="social">
+
+        <h2>Connect With Me</h2>
+
+        <a href="#">GitHub</a>
+
+        <a href="#">LinkedIn</a>
+
+        <a href="#">Facebook</a>
+
+        <a href="#">Instagram</a>
+
+    </section>
+
+    <!-- Footer -->
+
+    <footer>
+
+        <p>© 2026 Icon Dubaaha Daud LUBAABAH | Software Engineering Student | Built with HTML, CSS & JavaScript</p>
+
+    </footer>
+
+    <!-- Back to Top Button -->
+
+    <a href="#home" class="top-btn">⬆</a>
+
+    <script src="script.js"></script>
 
 </body>
+
 </html>
