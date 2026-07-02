@@ -9,8 +9,10 @@ function toggleMenu() {
 
     menu.classList.toggle("show");
 
-    if (menu.classList.contains("show")) if (icon.innerHTML.trim() === "☰")  {
-        icon.innerHTML= "✕";
+    if (menu.classList.contains("show")) {
+        if (icon.innerHTML.trim() === "☰") {
+            icon.innerHTML = "✕";
+        }
     } else {
         icon.innerHTML = "☰";
     }
@@ -33,4 +35,5 @@ window.onload = function(){
 
     document.getElementById("welcome").innerHTML =
     "Welcome to my Portfolio!";
-  
+
+}
