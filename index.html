@@ -1,642 +1,238 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Icon Dubaaha Daud Damilola — Software Engineering student, aspiring developer and creative problem-solver.">
+  <meta name="theme-color" content="#2b0926">
+  <title>Icon Dubaaha Daud Damilola | Portfolio</title>
 
-    <meta name="description" content="Official portfolio of Dubaa'ha Daud Damilola, Software Engineering student and developer. Explore projects, technical skills and achievements.">
-
-    <meta name="author" content="Dubaa'ha Daud Damilola">
-
-    <title>Dubaa'ha Daud Damilola | Software Engineer & Developer</title>
-
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-
-    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
-
-    <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css">
+  <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
+  <div class="ambient ambient-one"></div>
+  <div class="ambient ambient-two"></div>
 
-<!-- NAVIGATION -->
-
-<nav class="navbar">
-
-    <a href="#home" class="logo">
-        D<span>.</span>D
-    </a>
-
-    <div class="nav-links" id="navLinks">
-
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="logo" href="#home"><span class="logo-mark">D</span><span>ICON DUBA'AHA</span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Open navigation menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <div class="nav-links" id="navLinks">
         <a href="#home">Home</a>
         <a href="#about">About</a>
-        <a href="#skills">Skills</a>
-        <a href="#education">Education</a>
+        <a href="#skills">Tech Stack</a>
         <a href="#projects">Projects</a>
+        <a href="#education">Education</a>
         <a href="#contact">Contact</a>
+        <a class="nav-cv" href="assets/Dubaaha_Daud_Damilola_CV.pdf" download>Download CV ↓</a>
+      </div>
+    </nav>
+  </header>
 
-    </div>
-
-    <div class="nav-actions">
-
-        <button id="themeBtn" aria-label="Toggle theme" onclick="toggleTheme()">
-            ☾
-        </button>
-
-        <button class="menu-icon" id="menuIcon"
-            onclick="toggleMenu()" aria-label="Open navigation">
-            ☰
-        </button>
-
-    </div>
-
-</nav>
-
-
-<!-- HERO SECTION -->
-
-<section id="home" class="hero">
-
-    <div class="hero-content">
-
-        <div class="hero-text">
-
-            <span class="eyebrow">
-                SOFTWARE ENGINEERING STUDENT
-            </span>
-
-            <h1>
-                Hello, I'm <span>Dubaa'ha</span><br>
-                Daud Damilola.
-            </h1>
-
-            <h2>
-                Developer. Creative Thinker. Problem Solver.
-            </h2>
-
-            <p>
-                Building practical digital solutions, creating
-                meaningful user experiences and continuously
-                growing through technology.
-            </p>
-
-            <div class="hero-buttons">
-
-    <a href="#projects" class="btn primary">
-        Explore My Work →
-    </a>
-
-    <a href="cv.pdf" class="btn secondary" download>
-        ↓ Download My CV
-    </a>
-
-    <a href="#contact" class="btn outline">
-        Let's Connect
-    </a>
-
-</div>
-            <div class="hero-socials">
-
-                <a href="https://github.com/lubaabah24"
-                   target="_blank">GitHub ↗</a>
-
-                <a href="https://www.linkedin.com/in/dubaaha-daud-4647ba451/"
-                   target="_blank">LinkedIn ↗</a>
-
+  <main>
+    <section class="hero section-pad" id="home">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="eyebrow-line"></span> SOFTWARE ENGINEERING · WEB DEVELOPMENT</p>
+          <h1>Ideas into <span>impact.</span><br>Code into solutions.</h1>
+          <p class="hero-name">I'm <strong>Icon Dubaaha Daud Damilola</strong></p>
+          <p class="hero-description">A Software Engineering student and aspiring developer focused on building practical, accessible and user-friendly digital experiences.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#projects">Explore my work <span>↗</span></a>
+            <a class="btn btn-outline" href="assets/Dubaaha_Daud_Damilola_CV.pdf" download>Download CV <span>↓</span></a>
+          </div>
+          <div class="hero-note"><span class="status-dot"></span> Open to learning, collaboration and opportunities</div>
+        </div>
+        <div class="hero-visual">
+          <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div>
+          <div class="profile-frame">
+            <div class="profile-placeholder" aria-label="Empty profile photo placeholder">
+              <svg viewBox="0 0 24 24" role="img" aria-hidden="true"><circle cx="12" cy="8" r="3.7"></circle><path d="M4.5 20c.6-4.1 3.1-6.2 7.5-6.2s6.9 2.1 7.5 6.2"></path></svg>
+              <span>Profile photo</span>
             </div>
+          </div>
+          <div class="floating-card"><span class="floating-icon">✦</span><span><strong>Curious mind.</strong><small>Creative builder.</small></span></div>
+          <div class="hero-decoration">D<span>.</span></div>
+        </div>
+      </div>
+      <div class="hero-bottom-line"></div>
+    </section>
 
+    <section class="section-pad section" id="about">
+      <div class="container">
+        <div class="section-kicker">01 / A LITTLE ABOUT ME</div>
+        <div class="section-heading-row">
+          <h2>Building with <em>purpose.</em></h2>
+          <p class="section-intro">Technology is more than writing code; it is about creating useful experiences that make everyday tasks easier.</p>
+        </div>
+        <div class="about-card">
+          <div class="about-symbol">✧</div>
+          <p>Motivated Software Engineering student and aspiring developer focused on creating practical, accessible digital solutions. Combines hands-on web development, UI/UX design, software testing and creative content skills. Enjoys turning ideas into useful applications, learning new technologies, collaborating and solving real-world problems.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-pad section skills-section" id="skills">
+      <div class="container">
+        <div class="section-kicker">02 / WHAT I WORK WITH</div>
+        <div class="section-heading-row">
+          <h2>My <em>tech stack.</em></h2>
+          <p class="section-intro">Tools and technologies I use while learning, building and improving my craft.</p>
         </div>
 
-        <div class="hero-image">
-
-            <div class="image-decoration"></div>
-
-            <img src="profile.jpg"
-                 alt="Dubaa'ha Daud Damilola"
-                 class="profile-pic">
-
-            <div class="floating-card">
-                <span>✦</span>
-                Building with purpose.
-            </div>
-
+        <div class="tech-grid">
+          <article class="tech-card"><i class="devicon-html5-plain colored"></i><strong>HTML5</strong><small>Structure</small></article>
+          <article class="tech-card"><i class="devicon-css3-plain colored"></i><strong>CSS3</strong><small>Styling</small></article>
+          <article class="tech-card"><i class="devicon-javascript-plain colored"></i><strong>JavaScript</strong><small>Interactivity</small></article>
+          <article class="tech-card"><i class="devicon-php-plain colored"></i><strong>PHP</strong><small>Backend basics</small></article>
+          <article class="tech-card"><i class="devicon-python-plain colored"></i><strong>Python</strong><small>Programming</small></article>
+          <article class="tech-card"><i class="devicon-mysql-plain colored"></i><strong>MySQL</strong><small>Databases</small></article>
+          <article class="tech-card"><i class="devicon-nodejs-plain colored"></i><strong>Node.js</strong><small>Basics</small></article>
+          <article class="tech-card"><i class="devicon-git-plain colored"></i><strong>Git</strong><small>Version control</small></article>
+          <article class="tech-card"><i class="devicon-github-original"></i><strong>GitHub</strong><small>Collaboration</small></article>
+          <article class="tech-card"><i class="devicon-figma-plain colored"></i><strong>UI/UX</strong><small>Design concepts</small></article>
         </div>
 
-    </div>
-
-    <div class="hero-bottom">
-        <span>SCROLL TO EXPLORE</span>
-        <span>↓</span>
-    </div>
-
-</section>
-
-
-<!-- ABOUT SECTION -->
-
-<section id="about" class="section about">
-
-    <div class="section-heading">
-        <span>GET TO KNOW ME</span>
-        <h2>About Me</h2>
-    </div>
-
-    <div class="about-content">
-
-        <div class="about-text">
-
-            <h3>
-                Turning ideas into practical digital solutions.
-            </h3>
-
-            <p>
-                I am a Software Engineering student at Iconic Open
-                University with a strong interest in software
-                development, technology and creative problem-solving.
-            </p>
-
-            <p>
-                My experience includes building web applications,
-                designing user interfaces, software testing,
-                debugging and working with different digital tools.
-            </p>
-
-            <p>
-                I enjoy learning new technologies, exploring
-                innovative ideas and developing solutions that
-                address real-world problems.
-            </p>
-
-            <p>
-                Beyond development, I have interests in UI/UX design,
-                AI content creation, video editing and digital creativity.
-            </p>
-
+        <div class="skill-pills">
+          <span>Software testing &amp; debugging</span><span>Responsive design</span><span>GitHub Pages</span><span>Netlify</span><span>Video editing</span><span>Social media design</span>
         </div>
+      </div>
+    </section>
 
-        <div class="about-highlights">
-
-            <div class="highlight-card">
-                <span>01</span>
-                <h3>Development</h3>
-                <p>Building practical web applications.</p>
-            </div>
-
-            <div class="highlight-card">
-                <span>02</span>
-                <h3>Creativity</h3>
-                <p>Combining design and technology.</p>
-            </div>
-
-            <div class="highlight-card">
-                <span>03</span>
-                <h3>Growth</h3>
-                <p>Learning, improving and exploring.</p>
-            </div>
-
+    <section class="section-pad section" id="projects">
+      <div class="container">
+        <div class="section-kicker">03 / SELECTED WORK</div>
+        <div class="section-heading-row">
+          <h2>Things I've <em>created.</em></h2>
+          <p class="section-intro">A selection of academic and personal projects that reflect my growth and practical experience.</p>
         </div>
-
-    </div>
-
-</section>
-
-
-<!-- SKILLS SECTION -->
-
-<section id="skills" class="section skills">
-
-    <div class="section-heading">
-        <span>WHAT I WORK WITH</span>
-        <h2>Technical Skills</h2>
-        <p>Technologies and tools I use and continue to develop.</p>
-    </div>
-
-    <div class="skills-grid">
-
-        <div class="skill-card">
-            <div class="skill-icon">⌘</div>
-            <h3>Frontend Development</h3>
-            <p>HTML5, CSS3, JavaScript</p>
-        </div>
-
-        <div class="skill-card">
-            <div class="skill-icon">⚙</div>
-            <h3>Backend Development</h3>
-            <p>PHP, Python, MySQL, Node.js, Express.js (Basics)</p>
-        </div>
-
-        <div class="skill-card">
-            <div class="skill-icon">✧</div>
-            <h3>UI/UX Design</h3>
-            <p>User interface design and user experience principles.</p>
-        </div>
-
-        <div class="skill-card">
-            <div class="skill-icon">⌘</div>
-            <h3>Development Tools</h3>
-            <p>Git, GitHub, Netlify, GitHub Pages</p>
-        </div>
-
-        <div class="skill-card">
-            <div class="skill-icon">✓</div>
-            <h3>Software Quality</h3>
-            <p>Software testing, debugging and quality assurance.</p>
-        </div>
-
-        <div class="skill-card">
-            <div class="skill-icon">AI</div>
-            <h3>AI Evaluation</h3>
-            <p>AI training data, evaluation and data quality.</p>
-        </div>
-
-        <div class="skill-card">
-            <div class="skill-icon">▶</div>
-            <h3>Digital Content Creation</h3>
-            <p>Video editing and social media designs.</p>
-        </div>
-
-    </div>
-
-</section>
-
-
-<!-- EDUCATION SECTION -->
-
-<section id="education" class="section education">
-
-    <div class="section-heading">
-        <span>MY ACADEMIC JOURNEY</span>
-        <h2>Education</h2>
-    </div>
-
-    <div class="education-card">
-
-        <div class="education-icon">🎓</div>
-
-        <div>
-            <span class="education-label">UNDERGRADUATE EDUCATION</span>
-
-            <h3>B.Sc. Software Engineering</h3>
-
-            <h4>Iconic Open University</h4>
-
-            <p>300 Level · February 2025 – Present</p>
-        </div>
-
-    </div>
-
-</section>
-
-
-<!-- CERTIFICATIONS SECTION -->
-
-<section class="section certifications">
-
-    <div class="section-heading">
-        <span>LEARNING & DEVELOPMENT</span>
-        <h2>Certifications</h2>
-    </div>
-
-    <div class="certificate-grid">
-
-        <div class="certificate-card">
-
-            <div class="certificate-icon">C++</div>
-
-            <div>
-                <h3>C++ Programming</h3>
-                <p>Saylor.org University</p>
-                <span>November 26, 2026</span>
-            </div>
-
-        </div>
-
-        <div class="certificate-card">
-
-            <div class="certificate-icon">AI</div>
-
-            <div>
-                <h3>Building with Artificial Intelligence</h3>
-                <p>Saylor.org University</p>
-                <span>November 25, 2026</span>
-            </div>
-
-        </div>
-
-    </div>
-
-</section>
-
-
-<!-- PROJECTS SECTION -->
-
-<section id="projects" class="section projects">
-
-    <div class="section-heading">
-        <span>SELECTED WORK</span>
-        <h2>Featured Projects</h2>
-        <p>Some of my practical projects and development work.</p>
-    </div>
-
-    <div class="projects-grid">
-
-        <article class="project-card">
-
-            <div class="project-number">01</div>
-
+        <div class="project-grid">
+          <article class="project-card project-featured">
+            <div class="project-top"><span class="project-number">01</span><span class="project-type">Web application</span></div>
             <div class="project-icon">✈</div>
-
-            <span class="project-category">WEB APPLICATION</span>
-
             <h3>Triplo Travel Planner</h3>
-
-            <p>
-                A travel planning application designed to help users
-                organize trips, manage itineraries and plan travel budgets.
-            </p>
-
-            <div class="project-tech">
-                HTML · CSS · JavaScript
-            </div>
-
-            <a href="https://triplo-by-icon-dubaaha.netlify.app"
-               target="_blank" class="project-link">
-                View Live Project ↗
-            </a>
-
-        </article>
-
-
-        <article class="project-card">
-
-            <div class="project-number">02</div>
-
-            <div class="project-icon">🛡</div>
-
-            <span class="project-category">ACADEMIC PROJECT</span>
-
+            <p>Travel planning web app for organizing trips and itineraries.</p>
+            <div class="project-tech">Web development · Planning</div>
+            <a href="https://triplo-by-icon-dubaaha.netlify.app/" target="_blank" rel="noopener">View live project <span>↗</span></a>
+          </article>
+          <article class="project-card">
+            <div class="project-top"><span class="project-number">02</span><span class="project-type">Academic project</span></div>
+            <div class="project-icon">⌁</div>
             <h3>Community Security Incident Reporting System</h3>
-
-            <p>
-                An academic system concept for submitting, tracking
-                and managing community security incident reports.
-            </p>
-
-            <div class="project-tech">
-                Academic Project
-            </div>
-
-            <span class="project-status">
-                Academic Project
-            </span>
-
-        </article>
-
-
-        <article class="project-card">
-
-            <div class="project-number">03</div>
-
-            <div class="project-icon">⌨</div>
-
-            <span class="project-category">PERSONAL WEBSITE</span>
-
+            <p>A system concept for submitting, tracking and managing community security incident reports.</p>
+            <div class="project-tech">HTML · CSS · JavaScript · PHP · MySQL</div>
+            <span class="project-note">Academic project</span>
+          </article>
+          <article class="project-card">
+            <div class="project-top"><span class="project-number">03</span><span class="project-type">Personal project</span></div>
+            <div class="project-icon">▣</div>
             <h3>Personal Portfolio</h3>
-
-            <p>
-                A personal website showcasing my professional
-                background, technical skills and development projects.
-            </p>
-
-            <div class="project-tech">
-                HTML · CSS · JavaScript
-            </div>
-
-            <a href="https://lubaabah24.github.io/my-first-website/"
-               target="_blank" class="project-link">
-                View Live Project ↗
-            </a>
-
-        </article>
-
-
-        <article class="project-card">
-
-            <div class="project-number">04</div>
-
-            <div class="project-icon">▦</div>
-
-            <span class="project-category">WEB APPLICATION</span>
-
+            <p>A responsive website showcasing skills, projects and contact information.</p>
+            <div class="project-tech">HTML · CSS · JavaScript</div>
+            <a href="https://lubaabah24.github.io/my-first-website/" target="_blank" rel="noopener">View live project <span>↗</span></a>
+          </article>
+          <article class="project-card">
+            <div class="project-top"><span class="project-number">04</span><span class="project-type">Web application</span></div>
+            <div class="project-icon">＋</div>
             <h3>Calculator App</h3>
-
-            <p>
-                An interactive calculator for performing basic
-                arithmetic operations through a simple interface.
-            </p>
-
-            <div class="project-tech">
-                HTML · CSS · JavaScript
-            </div>
-
-            <a href="https://lubaabah24.github.io/calculator-app/"
-               target="_blank" class="project-link">
-                View Live Project ↗
-            </a>
-
-        </article>
-
-
-        <article class="project-card">
-
-            <div class="project-number">05</div>
-
+            <p>Interactive calculator built with HTML, CSS and JavaScript.</p>
+            <div class="project-tech">HTML · CSS · JavaScript</div>
+            <a href="https://lubaabah24.github.io/calculator-app/" target="_blank" rel="noopener">View live project <span>↗</span></a>
+          </article>
+          <article class="project-card">
+            <div class="project-top"><span class="project-number">05</span><span class="project-type">Web application</span></div>
             <div class="project-icon">☑</div>
-
-            <span class="project-category">WEB APPLICATION</span>
-
-            <h3>To-Do List App</h3>
-
-            <p>
-                A task management application that allows users
-                to add, complete and delete everyday tasks.
-            </p>
-
-            <div class="project-tech">
-                HTML · CSS · JavaScript
-            </div>
-
-            <a href="https://lubaabah24.github.io/todo-list-app/"
-               target="_blank" class="project-link">
-                View Live Project ↗
-            </a>
-
-        </article>
-
-
-        <article class="project-card">
-
-            <div class="project-number">06</div>
-
-            <div class="project-icon">☀</div>
-
-            <span class="project-category">API INTEGRATION</span>
-
+            <h3>Todo List App</h3>
+            <p>Task management app for organizing everyday tasks.</p>
+            <div class="project-tech">HTML · CSS · JavaScript</div>
+            <a href="https://lubaabah24.github.io/todo-list-app/" target="_blank" rel="noopener">View live project <span>↗</span></a>
+          </article>
+          <article class="project-card">
+            <div class="project-top"><span class="project-number">06</span><span class="project-type">Web application</span></div>
+            <div class="project-icon">☼</div>
             <h3>Weather App</h3>
-
-            <p>
-                A weather application using a weather API to display
-                current weather conditions and related information.
-            </p>
-
-            <div class="project-tech">
-                HTML · CSS · JavaScript · Weather API
-            </div>
-
-            <a href="https://lubaabah24.github.io/weather-app/"
-               target="_blank" class="project-link">
-                View Live Project ↗
-            </a>
-
-        </article>
-
-    </div>
-
-    <div class="github-more">
-
-        <a href="https://github.com/lubaabah24"
-           target="_blank" class="btn primary">
-            Explore My GitHub →
-        </a>
-
-    </div>
-
-</section>
-
-
-<!-- LANGUAGES -->
-
-<section class="section languages">
-
-    <div class="section-heading">
-        <span>COMMUNICATION</span>
-        <h2>Languages</h2>
-    </div>
-
-    <div class="language-list">
-
-        <span>English — Proficient</span>
-        <span>Yoruba — Native</span>
-        <span>Arabic — Intermediate</span>
-
-    </div>
-
-</section>
-
-
-<!-- CONTACT SECTION -->
-
-<section id="contact" class="section contact">
-
-    <div class="section-heading">
-
-        <span>LET'S CONNECT</span>
-
-        <h2>Have a project or opportunity?</h2>
-
-        <p>
-            I'm open to connecting with developers, recruiters,
-            collaborators and people building meaningful things.
-        </p>
-
-    </div>
-
-    <div class="contact-card">
-
-        <div class="contact-item">
-            <span>✉</span>
-            <div>
-                <small>Email</small>
-                <a href="mailto:dubaahadaud@gmail.com">
-                    dubaahadaud@gmail.com
-                </a>
-            </div>
+            <p>Weather app using a weather API.</p>
+            <div class="project-tech">HTML · CSS · JavaScript · Weather API</div>
+            <a href="https://lubaabah24.github.io/weather-app/" target="_blank" rel="noopener">View live project <span>↗</span></a>
+          </article>
         </div>
+      </div>
+    </section>
 
-        <div class="contact-item">
-            <span>☎</span>
-            <div>
-                <small>Phone</small>
-                <a href="tel:+2349138428623">
-                    +234 913 842 8623
-                </a>
-            </div>
+    <section class="section-pad section credentials-section" id="education">
+      <div class="container">
+        <div class="section-kicker">04 / MY BACKGROUND</div>
+        <div class="section-heading-row">
+          <h2>Learning &amp; <em>growth.</em></h2>
+          <p class="section-intro">A foundation in software engineering, supported by continued independent learning.</p>
         </div>
-
-        <div class="contact-item">
-            <span>⌖</span>
-            <div>
-                <small>Location</small>
-                <p>Lagos, Nigeria</p>
-            </div>
+        <div class="credentials-grid">
+          <article class="credential-card">
+            <span class="credential-label">EDUCATION</span>
+            <h3>B.Sc. Software Engineering</h3>
+            <p class="credential-place">Iconic Open University</p>
+            <p>300 Level · February 2025 – Present</p>
+          </article>
+          <article class="credential-card">
+            <span class="credential-label">CERTIFICATION</span>
+            <h3>C++ Programming</h3>
+            <p class="credential-place">Sayl.org University · CS107</p>
+            <p>November 26, 2026</p>
+          </article>
+          <article class="credential-card">
+            <span class="credential-label">CERTIFICATION</span>
+            <h3>Building with Artificial Intelligence</h3>
+            <p class="credential-place">Sayl.org University · CS205</p>
+            <p>November 25, 2026</p>
+          </article>
         </div>
+        <div class="language-row"><strong>Languages</strong><span>English — Proficient</span><span>Yoruba — Native</span><span>Arabic — Intermediate</span></div>
+      </div>
+    </section>
 
+    <section class="cv-section section-pad" id="cv">
+      <div class="container cv-panel">
+        <div>
+          <div class="section-kicker">A CLOSER LOOK</div>
+          <h2>Want the full <em>picture?</em></h2>
+          <p>Download my CV for a concise overview of my education, technical skills, certifications and projects.</p>
+        </div>
+        <a class="btn btn-light" href="assets/Dubaaha_Daud_Damilola_CV.pdf" download="Dubaaha_Daud_Damilola_CV.pdf">Download my CV <span>↓</span></a>
+      </div>
+    </section>
+
+    <section class="section-pad section contact-section" id="contact">
+      <div class="container">
+        <div class="section-kicker">05 / LET'S CONNECT</div>
+        <div class="section-heading-row">
+          <h2>Let's create <em>something useful.</em></h2>
+          <p class="section-intro">Have a project idea, collaboration or opportunity? I'd be happy to connect.</p>
+        </div>
+        <div class="contact-panel">
+          <div><span class="contact-label">EMAIL</span><a href="mailto:dubaahdadad@gmail.com">dubaahdadad@gmail.com</a></div>
+          <div><span class="contact-label">PHONE</span><a href="tel:09138428623">09138428623</a></div>
+          <div><span class="contact-label">LOCATION</span><p>Lagos, Nigeria</p></div>
+          <div><span class="contact-label">LINKEDIN</span><a href="https://linkedin.com/in/dubaaha-daud-4647/ba451" target="_blank" rel="noopener">Visit my profile ↗</a></div>
+          <div><span class="contact-label">GITHUB</span><a href="https://github.com/lubaabah24" target="_blank" rel="noopener">github.com/lubaabah24 ↗</a></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <a class="logo footer-logo" href="#home"><span class="logo-mark">D</span><span>ICON DUBA'AHA</span></a>
+      <p>© <span id="year"></span> Icon Dubaaha Daud Damilola. Built with care.</p>
+      <a href="#home" class="back-top" aria-label="Back to top">↑</a>
     </div>
+  </footer>
 
-    <a href="mailto:dubaahadaud@gmail.com"
-       class="btn primary">
-        Send Me an Email →
-    </a>
-
-</section>
-
-
-<!-- FOOTER -->
-
-<footer>
-
-    <a href="#home" class="footer-logo">D.D</a>
-
-    <p>
-        Building solutions. Shaping ideas. Growing in tech.
-    </p>
-
-    <div class="footer-links">
-
-        <a href="https://github.com/lubaabah24"
-           target="_blank">GitHub</a>
-
-        <a href="https://www.linkedin.com/in/dubaaha-daud-4647ba451/"
-           target="_blank">LinkedIn</a>
-
-        <a href="#contact">Contact</a>
-
-    </div>
-
-    <div class="footer-bottom">
-
-        © <span id="year"></span>
-        Dubaa'ha Daud Damilola.
-        All rights reserved.
-
-        <p>Designed & Developed by icon Dubaa'ha .</p>
-
-    </div>
-
-</footer>
-
-
-<!-- BACK TO TOP -->
-
-<a href="#home" class="top-btn" aria-label="Back to top">
-    ↑
-</a>
-
-
-<script src="script.js"></script>
-
+  <script src="script.js"></script>
 </body>
 </html>
